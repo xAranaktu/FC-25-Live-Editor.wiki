@@ -3,6 +3,7 @@
 - [Disclaimer](#disclaimer)
 - [Safety Measures](#safety-measures)
 - [Running the game without EAAC](#running-the-game-without-eaac)
+- [Launching FC 25 Live Editor with FIFA Mod Manager Mods](#launching-FC-25-live-editor-with-fifa-mod-manager-mods)
 
 # Getting Started
 This is a brief walk-through tutorial that illustrates how to run and use FC 25 Live Editor. 
@@ -53,8 +54,31 @@ You are using the tool at your own risk.
 # Safety Measures
 
 - Turn off game updates, so if EA will update the game you still will be able to use the tool.
-- (optional) Go offline mode on Steam/EA App/Origin, or turn off your internet if you can.
 
 # Running the game without EAAC
 
 Live Editor is using fake `EAAntiCheat.GameServiceLauncher.exe` to run the game without starting the real anticheat. The fake `EAAntiCheat.GameServiceLauncher.exe` will be automatically copied to your game installation dir by the live editor launcher. When you will close Live Editor launcher then it will automatically restore original `EAAntiCheat.GameServiceLauncher.exe`.
+
+# Launching FC 25 Live Editor with FIFA Mod Manager Mods
+
+Yes, you can use Live Editor with the [FIFA Mod Manager](https://www.fifaeditortool.com/) Mods.
+
+First of all run the game at least once without live editor, but with your mods applied. Do this to make sure that your mods are working fine and are not causing any crashes or other troubles. 
+If you are sure that the mods you are using are fine you can try to run the game with live editor and mods.
+
+1. Clear Advanced Launch Option in EA App/Steam
+
+![](https://i.imgur.com/LuOzgcs.png)
+
+2. Run Live Editor Launcher, go to settings and in "Advanced Launch Options" put this: `-dataPath FIFAModData`
+
+![](https://i.imgur.com/YekYZ6m.png)
+
+3. Run the game
+4. If you see in Fake EAAC Lanucher that the game starts with `-dataPath FIFAModData` argument then your mods are applied correctly.
+
+![](https://i.imgur.com/miGbSAp.png)
+
+Makre sure there is **only one** `-dataPath FIFAModData`, if the same argument is duplicated then the mods won't work
+
+![](https://i.imgur.com/fRBNKLK.png)
