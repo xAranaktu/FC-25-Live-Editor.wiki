@@ -4,7 +4,6 @@
 - [Editing players in Squad File](#editing-players-in-squad-file)
 - [Open Player Editor](#open-player-editor)
 - [Editing attributes](#editing-attributes)
-- [Team Selection Bias](#team-selection-bias)
 - [Changing Head Model](#changing-head-model)
 - [Saving changes](#saving-changes)
 
