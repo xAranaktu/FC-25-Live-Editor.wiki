@@ -5,6 +5,7 @@
 - [Open Player Editor](#open-player-editor)
 - [Editing Attributes](#editing-attributes)
 - [Editing Player Name](#editing-name)
+- [Editing Season Stats](#editing-stats)
 - [Changing Head Model](#changing-head-model)
 - [Saving Changes](#saving-changes)
 
@@ -86,6 +87,18 @@ To edit player name:
 
 6. From now on you should be able to see the new player name in-game. **In some cases it may be required to save your career, exit and load it again to clear the player names in-game cache.**
 
+# Editing Season Stats
+
+You can edit goal scored, assists and clean sheets acquired by player in the currently ongoing season.
+This is **available only in career mode and for players that participate in the same competitions as the team you manage + European cups**.
+
+To edit player stats:
+1. Click on `Season Statistics` Tab.
+2. Click on `-`/`+` to decrease/increase the value. (Don't go below 0 and above 100 if you don't want to break your career)
+
+![](https://i.imgur.com/oASCLdf.png)
+
+3. New value will be automatically saved. You don't need to confirm it anywhere.
 
 # Changing Head Model
 
