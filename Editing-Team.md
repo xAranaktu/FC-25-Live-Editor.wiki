@@ -101,6 +101,7 @@ Work only for Quick Simmed games!
 4. New value will be automatically saved. You don't need to confirm it anywhere.
 
 ![](https://i.imgur.com/fg86LNj.png)
+![](https://i.imgur.com/lz7Mp3w.png)
 
 # Saving changes
 
