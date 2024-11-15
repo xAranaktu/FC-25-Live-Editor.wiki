@@ -1,11 +1,12 @@
 # Table of Contents
 - [Make Backups!](#make-backups-)
-- [In-game screen](#in-game-screen)
-- [Editing players in Squad File](#editing-players-in-squad-file)
+- [In-game Screen](#in-game-screen)
+- [Editing Players in Squad File](#editing-players-in-squad-file)
 - [Open Player Editor](#open-player-editor)
-- [Editing attributes](#editing-attributes)
+- [Editing Attributes](#editing-attributes)
+- [Editing Player Name](#editing-name)
 - [Changing Head Model](#changing-head-model)
-- [Saving changes](#saving-changes)
+- [Saving Changes](#saving-changes)
 
 The FC Live Editor tool is designed to work in **Manager Career Mode**. 
 Some features may not work in player career mode or tournament mode.
@@ -24,7 +25,7 @@ You can be in squad hub or central or office. Literally anywhere except "Edit Pl
 
 ![](https://i.imgur.com/s4i6TJv.png)
 
-# Editing players in Squad File
+# Editing Players in Squad File
 
 Yes, you can use this to edit players in squad file. Edit the player as the described below. 
 After players are edited, in-game go to Customize -> Profiles -> Save Squads
@@ -53,7 +54,7 @@ To open player editor:
 
 - You can now edit the player.
 
-# Editing attributes
+# Editing Attributes
 
 [Video](https://youtu.be/POSxSDRGaDc) that you can follow
 
@@ -64,6 +65,27 @@ To edit player attributes:
 
 2. Change attributes as you want
 3. [Apply Changes](#Saving-changes)
+
+# Editing Name
+
+To edit player name:
+1. Click on `Player Name` button
+
+![](https://i.imgur.com/4nyZc9F.png)
+
+2. New popup will appear. 
+3. On left side you have `Name Ids`, it's a pool of names that exist in game if you don't want to create custom name. It's also crucial for commentary. If you want to have a youth player with Messi commentary you should set the same name IDs (hovewer, it sometimes doesn't work)
+4. On right side you have `Custom Name`. Here you can define any name you want. It has higher priority than `Name Ids`.
+
+![](https://i.imgur.com/434N8gN.png)
+![](https://i.imgur.com/Pns9dkZ.png)
+
+5. After you have filled the inputs press the `Save` button
+
+![](https://i.imgur.com/Jx6OoVU.png)
+
+6. From now on you should be able to see the new player name in-game. **In some cases it may be required to save your career, exit and load it again to clear the player names in-game cache.**
+
 
 # Changing Head Model
 
@@ -93,7 +115,7 @@ If you want to remove the head model simply do the opposite:
 5. [Apply Changes](#Saving-changes)
 6. Find the player in squad hub/transfer hub to confirm the change
 
-# Saving changes
+# Saving Changes
 
 After you edit player you need to save him to let the game know that you edited something
 This can be done by clicking on `Player` -> `Save` in top left corner of the player editor window
