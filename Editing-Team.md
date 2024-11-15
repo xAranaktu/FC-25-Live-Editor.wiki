@@ -2,6 +2,9 @@
 - [Make Backups](#make-backups)
 - [Editing teams in Squad File](#editing-teams-in-squad-file)
 - [Open Team Editor](#open-team-editor)
+- [Editing Standings](#editing-standings)
+- [Editing Fixtures](#editing-fixtures)
+- [Match-Fixing](#match-fixing)
 - [Saving changes](#saving-changes)
 - [Other](#other)
 
@@ -43,6 +46,61 @@ To open team editor:
 ![](https://i.imgur.com/cVJXw2l.png)
 
 - You can now edit the team.
+
+# Editing Standings
+
+This is **available only in career mode and for teams that participate in the same competitions as the team you manage + European cups**.
+
+To edit the standing:
+
+1. Click on `Standings` Tab
+2. Click on `Competition Name` Tab
+3. Click on `Home` or `Away` Tab.
+
+![](https://i.imgur.com/qgvNumj.png)
+
+4. Click on `-`/`+` to decrease/increase the value. (Don't go below 0 and above 100 if you don't want to break your career)
+5. If you changed the `Win/Draw/Lose` count then make sure the number of played games is the same as if was before your changes. (For example if the team score was 0/0/3 then it should be 3/0/0, not 100/0/0)
+6. New value will be automatically saved. You don't need to confirm it anywhere.
+
+# Editing Fixtures
+
+This is **available only in career mode and for teams that participate in the same competitions as the team you manage + European cups**.
+
+Work only for Quick Simmed games!
+
+You can reschedule league fixture (not recommended for cup games) or match-fix it. 
+If you just want a team to win all their games check [Match-Fixing](#match-fixing)
+
+To edit single fixture:
+
+1. Click on `Fixtures` Tab
+2. Click on `Edit` button for the fixture you want to reschedule or match-fix.
+
+![](https://i.imgur.com/JJkC9zj.png)
+
+3. To reschedule to match just edit the date in right column.
+4. To match-fix the fixture edit the score. Goals scored by both teams must be set at 0 or above to make the match-fixing work.
+5. Press save button to apply the changes
+
+![](https://i.imgur.com/ckSzdQ8.png)
+
+
+# Match-Fixing
+
+This is **available only in career mode and for teams that participate in the same competitions as the team you manage + European cups**.
+
+Work only for Quick Simmed games!
+
+1. Click on `Match-Fixing` Tab
+2. You can define the team as:
+- **Ref's Favourite** - Will win all quick simmed games
+- **Ref's Disliked** - Will lose all quick simmed games
+
+3. Change the `priority` if you have multiple liked/disliked teams. If they clash, the one with higher priority will win/lose.
+4. New value will be automatically saved. You don't need to confirm it anywhere.
+
+![](https://i.imgur.com/fg86LNj.png)
 
 # Saving changes
 
