@@ -88,7 +88,7 @@ To edit single fixture:
 
 # Match-Fixing
 
-This is **available only in career mode and for teams that participate in the same competitions as the team you manage + European cups**.
+This is **available only in career mode**.
 
 Work only for Quick Simmed games!
 
