@@ -44,7 +44,9 @@ To open team editor:
 
 1. (optional) Swap players on pitch by clicking on player miniface or on swap icon in player list
 2. Activate `Freeze lineup` above the list of players
+
 ![](https://i.imgur.com/Gx7Iwus.png)
+
 3. [Apply Changes](#Saving-changes)
 
 # Saving changes
