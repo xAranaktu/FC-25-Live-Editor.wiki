@@ -2,6 +2,7 @@
 - [Make Backups](#make-backups)
 - [Editing teams in Squad File](#editing-teams-in-squad-file)
 - [Open Team Editor](#open-team-editor)
+- [Editing Transfer Budget](#editing-transfer-budget)
 - [Editing Standings](#editing-standings)
 - [Editing Fixtures](#editing-fixtures)
 - [Match-Fixing](#match-fixing)
@@ -46,6 +47,21 @@ To open team editor:
 ![](https://i.imgur.com/cVJXw2l.png)
 
 - You can now edit the team.
+
+# Editing Transfer Budget
+
+In career mode you can edit transfer budget of the team that you manage. It's not available for teams managed by CPU.
+
+To edit transfer budget:
+- Click on `Basic Info` tab
+- Edit `Transfer Budget` (Don't go above 2 000 000 000, unless you want to break your career save)
+
+![](https://i.imgur.com/y7WcNE6.png)
+
+- [Save Changes](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Editing-Team#saving-changes)
+
+
+![](https://i.imgur.com/iY7HRpW.png)
 
 # Editing Standings
 
