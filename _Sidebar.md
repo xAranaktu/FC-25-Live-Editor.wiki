@@ -8,5 +8,6 @@
     * [Editing Team](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Editing-Team)
         * [Transfer Bans](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Transfer-Bans)
         * [Formation Editor](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Formation-Editor)
+    * [Editing Database](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Editing-Database)
     * [Creating Job Offers](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Creating-Job-Offer)
     * [Player Transfers](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Player-Transfers)
