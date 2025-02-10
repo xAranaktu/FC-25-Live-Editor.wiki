@@ -14,6 +14,7 @@ The biggest improvements since previous version of my LUA API are:
 - OOP
 - Improved database operations performance
 - [Events](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-Events)
+- [HTTP Requests](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-HTTP-Requests)
 
 ## Global Variables
 
