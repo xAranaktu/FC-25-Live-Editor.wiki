@@ -2,7 +2,7 @@
 
 Your logger. Writes text to Live Editor console and to the log file (that you can find in logs folder in the same directory where Live Editor is).
 
-[logger.lua](https://github.com/xAranaktu/FC-24-Live-Editor/tree/main/lua/libs/v2/imports/logger.lua)
+[logger.lua](https://github.com/xAranaktu/FC-25-Live-Editor/tree/main/lua/libs/v2/imports/logger.lua)
 
 ## Fields
 

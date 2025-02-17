@@ -3,9 +3,8 @@
 This functionality allows you to execute your lua code before or after certain game function. Make sure that your callback function takes same amount of parameters as the original function.
 
 Examples of scripts using events:
-* [auto_import_gameplay.lua](https://github.com/xAranaktu/FC-24-Live-Editor/blob/main/lua/scripts/auto_import_gameplay.lua)
-* [auto_max_user_team_form_morale_sharpness.lua](https://github.com/xAranaktu/FC-24-Live-Editor/blob/main/lua/scripts/auto_max_user_team_form_morale_sharpness.lua)
-* [vpro_always_starter.lua](https://github.com/xAranaktu/FC-24-Live-Editor/blob/main/lua/scripts/vpro_always_starter.lua)
+* [auto_max_user_team_form_morale_sharpness.lua](https://github.com/xAranaktu/FC-25-Live-Editor/blob/main/lua/scripts/auto_max_user_team_form_morale_sharpness.lua)
+* [vpro_always_starter.lua](https://github.com/xAranaktu/FC-25-Live-Editor/blob/main/lua/scripts/vpro_always_starter.lua)
 
 # Functions
 
@@ -26,7 +25,7 @@ Examples of scripts using events:
 
 ## LEInitDoneEvent
 
-*This function is triggered when live editor finish its initialization process, just before the UI appears. Use this if you want to execute your code at game startup. Like for example automatically importing your gameplay edited file: [auto_import_gameplay.lua](https://github.com/xAranaktu/FC-24-Live-Editor/blob/main/lua/scripts/auto_import_gameplay.lua)*
+*This function is triggered when live editor finish its initialization process, just before the UI appears. Use this if you want to execute your code at game startup.
 
 
 > *Original function declaration*
@@ -56,7 +55,7 @@ bool EventsManager::HandleMessage(EventsManager* _this, EventMessageId event_id,
 | Type | Name | Description |
 | -----| ---- | ----------- |
 | EventsManager* | _this | Pointer to FC EventsManager instance |
-| EventMessageId | event_id | ID of the event. You can find all `ENUM_CM_EVENT_MSG_*` in [enums.lua](https://raw.githubusercontent.com/xAranaktu/FC-24-Live-Editor/main/lua/libs/v2/imports/career_mode/enums.lua)  |
+| EventMessageId | event_id | ID of the event. You can find all `ENUM_CM_EVENT_MSG_*` in [enums.lua](https://raw.githubusercontent.com/xAranaktu/FC-25-Live-Editor/main/lua/libs/v2/imports/career_mode/enums.lua)  |
 | void* | event | Pointer to event data. Different for every event id. For example for `ENUM_CM_EVENT_MSG_DAY_PASSED` it may contain info about current date, and for `ENUM_CM_EVENT_MSG_INJURY` it may contain info about player injury |
 
 > *Allowed event names*

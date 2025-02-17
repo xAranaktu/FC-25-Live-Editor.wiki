@@ -19,13 +19,13 @@ In VPRO mode the `real` attributes are stored in player growth tree. But the gam
 
 ## Methods for editing your VPRO
 
-1. [Cheat Table with 999 Skill Points script](https://github.com/xAranaktu/fc-24-CM-Cheat-Table/wiki/999-Skill-Points)
+1. [Cheat Table with 999 Skill Points script](https://github.com/xAranaktu/FC-25-CM-Cheat-Table/wiki/999-Skill-Points)
 2. (HARD) Editing legacy file storing info about how many attributes you get per point in growth tree. For example 10 acceleration instead of 5.
 3. [vpro_99ovr.lua for Live Editor](#vpro_99ovr.lua)
 
 ## vpro_99ovr.lua
 
-This lua script that you can find [here](https://raw.githubusercontent.com/xAranaktu/FC-24-Live-Editor/main/lua/scripts/vpro_99ovr.lua) can be executed in Live Editor Lua Engine (Features -> Lua Engine -> execute). Imo. currently the best option, but requires basic understanding of [LUA](https://www.lua.org/pil/1.html)
+This lua script that you can find [here](https://raw.githubusercontent.com/xAranaktu/FC-25-Live-Editor/main/lua/scripts/vpro_99ovr.lua) can be executed in Live Editor Lua Engine (Features -> Lua Engine -> execute). Imo. currently the best option, but requires basic understanding of [LUA](https://www.lua.org/pil/1.html)
 
 Script needs to be executed before you load your career save everytime you play the game. It will automatically change all of your attributes to 99, assign 4 play styles (Power Shot, Power Header, Rapid & Quick Reflexes) and 1 playstyle+ (TRIVELA).
 

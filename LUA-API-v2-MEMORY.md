@@ -2,7 +2,7 @@
 
 Provides access to the process memory.
 
-[memory.lua](https://github.com/xAranaktu/FC-24-Live-Editor/tree/main/lua/libs/v2/imports/memory.lua)
+[memory.lua](https://github.com/xAranaktu/FC-25-Live-Editor/tree/main/lua/libs/v2/imports/memory.lua)
 
 ## Fields
 
