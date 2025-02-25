@@ -24,6 +24,13 @@ The biggest improvements since previous version of my LUA API are:
 * [LOGGER](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-LOGGER)
 * [MEMORY](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-MEMORY)
 
+## Other
+
+* [Transfer Ban Manager](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-Transfer-Ban-Manager)
+* [Aardbark Manager](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-Aardvark-Manager)
+* [Gameplay Attribulator](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-Gameplay-Attribulator)
+* [Game Localization Manager](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-Game-Localization-Manager)
+
 ## LE_VERSION
 
 A global variable (not a function) that holds a string containing the running Live Editor version.
