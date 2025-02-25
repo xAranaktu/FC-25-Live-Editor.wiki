@@ -66,7 +66,7 @@ Translated string
 > *Example*
 
 ```
-print(LE.game_localization_manager:SetString("TrophyName_Abbr15_210")
+print(LE.game_localization_manager:GetString("TrophyName_Abbr15_210"))
 ```
 ```
 Coppa Italia
