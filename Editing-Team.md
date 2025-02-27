@@ -2,6 +2,7 @@
 - [Make Backups](#make-backups)
 - [Editing teams in Squad File](#editing-teams-in-squad-file)
 - [Open Team Editor](#open-team-editor)
+- [Editing Team Name](#editing-team-name)
 - [Editing Transfer Budget](#editing-transfer-budget)
 - [Editing Standings](#editing-standings)
 - [Editing Fixtures](#editing-fixtures)
@@ -47,6 +48,32 @@ To open team editor:
 ![](https://i.imgur.com/cVJXw2l.png)
 
 - You can now edit the team.
+
+# Editing Team Name
+
+Live Editor is able to temporary overwrite team name. This change will be only visible when you play with the tool.
+
+To change team name:
+- Open the team you want to rename in the [Team Editor](#open-team-editor)
+- Click on the team name button 
+
+![](https://i.imgur.com/pWhYlW6.png)
+
+- Fill the form and click "Save"
+
+![](https://i.imgur.com/rHnV8Nb.png)
+
+- Done
+
+After you save the custom name will be stored in 
+
+`C:\FC 25 Live Editor\extensions\global\custom_team_names.csv` 
+
+or 
+
+`C:\FC 25 Live Editor\extensions\careers\<save_uid>\custom_team_names.csv` (depending on the game mode you are loaded in when editing the name)
+
+Deleting/Editing that file will allow you to restore original names.
 
 # Editing Transfer Budget
 
