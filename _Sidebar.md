@@ -12,3 +12,4 @@
     * [Editing Database](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Editing-Database)
     * [Creating Job Offers](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Creating-Job-Offer)
     * [Player Transfers](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Player-Transfers)
+    * [Advanced Filters](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Advanced-Filters)
