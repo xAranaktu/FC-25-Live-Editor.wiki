@@ -30,6 +30,7 @@ The biggest improvements since previous version of my LUA API are:
 * [Aardbark Manager](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-Aardvark-Manager)
 * [Gameplay Attribulator](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-Gameplay-Attribulator)
 * [Game Localization Manager](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-Game-Localization-Manager)
+* [Player Development Manager](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/LUA-API-v2-Player-Development-Manager)
 
 ## LE_VERSION
 
