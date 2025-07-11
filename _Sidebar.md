@@ -8,6 +8,7 @@
         * [Generating Miniface](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Generating-Miniface)
         * [Importing Miniface](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Importing-Miniface)
     * [Editing Team](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Editing-Team)
+        * [Coaches](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Team-Coaches)
         * [Transfer Bans](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Transfer-Bans)
         * [Formation Editor](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Formation-Editor)
     * [Editing Database](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Editing-Database)
