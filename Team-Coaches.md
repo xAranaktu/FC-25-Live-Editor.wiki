@@ -25,6 +25,6 @@ This option will change:
 - Att Skills to 5 stars
 - Tactical Knowledge level to expert
 
-![](https://i.imgur.com/LmvrWHp.png)
+![](https://i.imgur.com/CDvl6dm.png)
 
 ![](https://i.imgur.com/YEa0nC7.png)
