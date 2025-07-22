@@ -4,7 +4,7 @@ FC Live Editor is using [Lua 5.4.6](http://www.lua.org/manual/5.4/) as main scri
 
 You can execute lua code by opening Features -> Lua Engine -> execute.
 
-![](https://i.imgur.com/q4xDg4X.png)
+![](https://i.imgur.com/xfTg1fJ.png)
 ![](https://i.imgur.com/3NuuQwf.png)
 
 ## What's new in v2?
