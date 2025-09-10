@@ -14,7 +14,8 @@ As the direct transfer of your player in player career mode is not possible, byp
 3. Go to "Career Mode" -> "Player Career" and activate "Bypass Objectives"
     - Change Contract Status to "Transfer"
     - Change Target Team to any team you want.
-    ![](https://i.imgur.com/MGZ4z1V.png)
+
+![](https://i.imgur.com/MGZ4z1V.png)
 
 4. End Season in-game
 
